@@ -2,34 +2,34 @@
 
 ### Your Identity. Your Portfolio. Your Future.
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/soumyadip190622/web-dev-website/main/folioforge/assets/img/folioforge-logo.png](https://raw.githubusercontent.com/soumyadip190622/web-dev-website/main/folioforge/assets/img/folioforge-logo.png)" alt="FolioForge Logo" width="280">
-\</p>
+<p align="center">
+  <img src="folioforge/assets/img/folioforge-logo-readme.png" alt="FolioForge Logo" width="280">
+</p>
 
-\<p align="center">
-&#x20; \<strong>A modern portfolio marketplace connecting students with talented student developers.\</strong>
-&#x20; \<br>
-&#x20; Discover beautiful designs, find your perfect style, and transform your professional identity into a stunning website.
-\</p>
+<p align="center">
+  <strong>A modern portfolio marketplace connecting students with talented student developers.</strong>
+  <br>
+  Discover beautiful designs, find your perfect style, and transform your professional identity into a stunning website.
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://folio-forge-mu.vercel.app](https://folio-forge-mu.vercel.app)">\<strong>Live Preview\</strong>\</a> \&nbsp;·\&nbsp;
-&#x20; \<a href="#features">\<strong>Features\</strong>\</a> \&nbsp;·\&nbsp;
-&#x20; \<a href="#getting-started">\<strong>Get Started\</strong>\</a>
-\</p>
+<p align="center">
+  <a href="https://folio-forge-mu.vercel.app"><strong>Live Preview</strong></a> &nbsp;·&nbsp;
+  <a href="#features"><strong>Features</strong></a> &nbsp;·&nbsp;
+  <a href="#getting-started"><strong>Get Started</strong></a>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5">
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3">
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript">
-&#x20; \<img src="[https://img.shields.io/badge/Responsive-Design-22C55E?style=for-the-badge](https://img.shields.io/badge/Responsive-Design-22C55E?style=for-the-badge)" alt="Responsive Design">
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Responsive-Design-22C55E?style=for-the-badge" alt="Responsive Design">
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Deployment-Vercel-black?style=flat-square&logo=vercel](https://img.shields.io/badge/Deployment-Vercel-black?style=flat-square\&logo=vercel)" alt="Vercel">
-&#x20; \<img src="[https://img.shields.io/badge/Category-Web%20Development-blue?style=flat-square](https://img.shields.io/badge/Category-Web%20Development-blue?style=flat-square)" alt="Web Development">
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Student%20Portfolios-orange?style=flat-square](https://img.shields.io/badge/Focus-Student%20Portfolios-orange?style=flat-square)" alt="Student Portfolios">
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Deployment-Vercel-black?style=flat-square&logo=vercel" alt="Vercel">
+  <img src="https://img.shields.io/badge/Category-Web%20Development-blue?style=flat-square" alt="Web Development">
+  <img src="https://img.shields.io/badge/Focus-Student%20Portfolios-orange?style=flat-square" alt="Student Portfolios">
+</p>
 
 ---
 
@@ -49,11 +49,12 @@ The platform also features **Bro AI**, an intelligent website assistant designed
 
 To make professional online identities accessible to every student and create opportunities for student developers through meaningful digital collaboration.
 
-\<p align="center">
-&#x20; \<a href="[https://folio-forge-mu.vercel.app](https://folio-forge-mu.vercel.app)">
-&#x20;   \<img src="[https://img.shields.io/badge/EXPLORE%20FOLIOFORGE-Visit%20Live%20Website-FFB547?style=for-the-badge&logo=vercel&logoColor=black](https://img.shields.io/badge/EXPLORE%20FOLIOFORGE-Visit%20Live%20Website-FFB547?style=for-the-badge\&logo=vercel\&logoColor=black)" alt="Explore FolioForge">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://folio-forge-mu.vercel.app">
+
+  <img src="https://img.shields.io/badge/EXPLORE%20FOLIOFORGE-Visit%20Live%20Website-FFB547?style=for-the-badge&logo=vercel&logoColor=black" alt="Explore FolioForge">
+  </a>
+</p>
 
 ---
 
@@ -601,11 +602,12 @@ The live FolioForge website is deployed on **Vercel**.
 
 ### Live Deployment
 
-\<p align="center">
-&#x20; \<a href="[https://folio-forge-mu.vercel.app](https://folio-forge-mu.vercel.app)">
-&#x20;   \<img src="[https://img.shields.io/badge/LIVE%20PROJECT-FolioForge-FFB547?style=for-the-badge&logo=vercel&logoColor=black](https://img.shields.io/badge/LIVE%20PROJECT-FolioForge-FFB547?style=for-the-badge\&logo=vercel\&logoColor=black)" alt="FolioForge Live Project">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://folio-forge-mu.vercel.app">
+
+  <img src="https://img.shields.io/badge/LIVE%20PROJECT-FolioForge-FFB547?style=for-the-badge&logo=vercel&logoColor=black" alt="FolioForge Live Project">
+  </a>
+</p>
 
 ### Deploy Your Own Version
 
@@ -689,16 +691,26 @@ Aspiring Software Engineer | CSE Undergraduate
 
 Passionate about software development, artificial intelligence, and building meaningful digital products.
 
-\<p align="center">   \<a href="[https://github.com/soumyadip190622](https://github.com/soumyadip190622)">     \<img src="[https://img.shields.io/badge/GitHub-soumyadip190622-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-soumyadip190622-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile">   \</a>   \<a href="[https://www.linkedin.com/in/soumyadip-samanta-31b9b3428/](https://www.linkedin.com/in/soumyadip-samanta-31b9b3428/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Soumyadip%20Samanta-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Soumyadip%20Samanta-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn Profile">   \</a>   \<a href="[https://folio-forge-mu.vercel.app](https://folio-forge-mu.vercel.app)">     \<img src="[https://img.shields.io/badge/Portfolio-FolioForge-FFB547?style=for-the-badge&logo=vercel&logoColor=black](https://img.shields.io/badge/Portfolio-FolioForge-FFB547?style=for-the-badge\&logo=vercel\&logoColor=black)" alt="FolioForge Website">   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/soumyadip190622">
+  <img src="https://img.shields.io/badge/GitHub-soumyadip190622-181717?style=for-the-badge&logo=github" alt="GitHub Profile">
+  </a>
+  <a href="https://www.linkedin.com/in/soumyadip-samanta-31b9b3428/">
+  <img src="https://img.shields.io/badge/LinkedIn-Soumyadip%20Samanta-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn Profile">
+  </a>
+  <a href="https://folio-forge-mu.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-FolioForge-FFB547?style=for-the-badge&logo=vercel&logoColor=black" alt="FolioForge Website">
+  </a> </p>
 
 ---
 
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/soumyadip190622/web-dev-website/main/folioforge/assets/img/folioforge-logo.png](https://raw.githubusercontent.com/soumyadip190622/web-dev-website/main/folioforge/assets/img/folioforge-logo.png)" alt="FolioForge" width="180"> \</p>
+<p align="center">
+  <img src="folioforge/assets/img/folioforge-logo-readme.png" alt="FolioForge" width="180"> </p>
 
-\<h3 align="center">Your Identity. Your Portfolio. Your Future.\</h3>
+<h3 align="center">Your Identity. Your Portfolio. Your Future.</h3>
 
-\<p align="center">
-&#x20; Built with passion, creativity, and code.
-&#x20; \<br>\<br>
-&#x20; If you like this project, consider giving it a ⭐ on GitHub!
-\</p>
+<p align="center">
+  Built with passion, creativity, and code.
+  <br><br>
+  If you like this project, consider giving it a ⭐ on GitHub!
+</p>
