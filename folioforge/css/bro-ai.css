@@ -1,0 +1,130 @@
+/* =====================================================================
+   Bro AI — Real-Time Portfolio Assistant Widget
+   Matches FolioForge design tokens (dark & light themes)
+   ===================================================================== */
+
+/* Floating launcher + greeting bubble */
+.bro-fab-wrap{position:fixed;right:22px;bottom:22px;z-index:240;display:flex;align-items:flex-end;gap:12px}
+.bro-greet{position:relative;max-width:230px;padding:10px 30px 10px 14px;border-radius:16px 16px 4px 16px;background:var(--card);border:1px solid var(--acc-line);box-shadow:var(--sh);font-size:.82rem;line-height:1.4;color:var(--ink);cursor:pointer;animation:broPop .4s var(--ease) both}
+.bro-greet strong{color:var(--acc-text)}
+.bro-greet-x{position:absolute;top:6px;right:7px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;color:var(--mut);font-size:.7rem}
+.bro-greet-x:hover{background:var(--acc-soft);color:var(--ink)}
+.bro-greet[hidden]{display:none}
+
+.bro-fab{position:relative;width:64px;height:64px;padding:0;border-radius:50%;display:grid;place-items:center;background:#040d21;border:2px solid rgba(56,189,248,.65);color:#fff;box-shadow:0 12px 34px rgba(14,165,233,.4),0 8px 24px rgba(0,0,0,.4);transition:transform .3s var(--ease),box-shadow .3s,border-color .3s;flex:none;overflow:visible}
+.bro-fab::before{content:"";position:absolute;inset:-5px;border-radius:50%;background:conic-gradient(from 0deg,#38bdf8,var(--mint),var(--acc),#38bdf8);opacity:.55;z-index:-1;filter:blur(7px);animation:broSpin 5s linear infinite}
+.bro-fab:hover{transform:translateY(-4px) scale(1.06);border-color:#7dd3fc;box-shadow:0 16px 42px rgba(14,165,233,.55),0 12px 30px rgba(0,0,0,.45)}
+.bro-fab-img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;transition:transform .3s var(--ease),filter .25s}
+.bro-fab-close{position:absolute;inset:0;border-radius:50%;display:grid;place-items:center;background:rgba(4,13,33,.72);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);font-size:1.3rem;color:#fff;opacity:0;transform:scale(.8);transition:opacity .22s var(--ease),transform .22s var(--ease);pointer-events:none}
+.bro-fab.is-open .bro-fab-close{opacity:1;transform:scale(1)}
+.bro-fab.is-open .bro-fab-img{filter:brightness(.55)}
+.bro-fab-dot{position:absolute;top:1px;right:1px;width:13px;height:13px;border-radius:50%;background:#34d399;border:2.5px solid var(--bg);box-shadow:0 0 10px rgba(52,211,153,.85);z-index:2}
+.bro-fab-dot.local{background:var(--acc)}
+
+@keyframes broSpin{to{transform:rotate(360deg)}}
+@keyframes broPop{from{opacity:0;transform:translateY(12px) scale(.94)}}
+
+/* Chat panel */
+.bro-panel{position:fixed;right:22px;bottom:94px;z-index:245;width:min(404px,calc(100vw - 28px));height:min(610px,calc(100dvh - 122px));padding:0;margin:0;display:flex;flex-direction:column;border-radius:24px;overflow:hidden;background:color-mix(in srgb,var(--card) 94%,transparent);border:1px solid var(--line2);box-shadow:0 30px 90px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.04) inset;-webkit-backdrop-filter:blur(24px) saturate(160%);backdrop-filter:blur(24px) saturate(160%);transform-origin:bottom right;animation:broOpen .32s var(--ease) both}
+.bro-panel[hidden]{display:none}
+.bro-panel.wide{width:min(540px,calc(100vw - 28px));height:calc(100dvh - 118px)}
+@keyframes broOpen{from{opacity:0;transform:translateY(18px) scale(.94)}}
+
+/* Header */
+.bro-head{display:flex;align-items:center;gap:11px;padding:14px 14px 13px 16px;background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 18%,var(--card2)),color-mix(in srgb,var(--mint) 8%,var(--card2)));border-bottom:1px solid var(--line)}
+.bro-avatar{position:relative;width:44px;height:44px;flex:none;border-radius:50%;display:grid;place-items:center;background:#040d21;border:1.5px solid rgba(56,189,248,.65);box-shadow:0 6px 18px rgba(14,165,233,.32)}
+.bro-avatar-img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+.bro-avatar .bro-live-dot{position:absolute;right:-1px;bottom:-1px;width:12px;height:12px;border-radius:50%;background:#34d399;border:2px solid var(--card2);z-index:2}
+.bro-avatar .bro-live-dot.local{background:var(--acc)}
+.bro-title-box{min-width:0;flex:1}
+.bro-title-row{display:flex;align-items:center;gap:7px}
+.bro-title-row strong{font:800 1.02rem var(--head);letter-spacing:-.02em}
+.bro-mode{padding:2px 8px;border-radius:999px;font:700 .62rem var(--mono);text-transform:uppercase;letter-spacing:.06em;background:rgba(52,211,153,.16);color:#34d399;border:1px solid rgba(52,211,153,.35)}
+.bro-mode.local{background:var(--acc-soft);color:var(--acc-text);border-color:var(--acc-line)}
+.bro-sub{display:block;font-size:.73rem;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bro-head-actions{display:flex;gap:4px}
+.bro-hbtn{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;color:var(--mut);transition:.2s}
+.bro-hbtn:hover{background:var(--acc-soft);color:var(--ink)}
+
+/* Scope banner */
+.bro-scope{display:flex;align-items:center;gap:7px;padding:6px 14px;background:var(--bg2);border-bottom:1px solid var(--line);font:500 .69rem var(--mono);color:var(--mut)}
+.bro-scope i{color:var(--mint);font-size:.72rem}
+
+/* Messages area */
+.bro-msgs{flex:1;min-height:0;overflow-y:auto;padding:16px 14px 10px;display:flex;flex-direction:column;gap:13px;scroll-behavior:smooth}
+.bro-msgs::-webkit-scrollbar{width:6px}
+.bro-msgs::-webkit-scrollbar-thumb{background:var(--line2);border-radius:99px}
+
+.bro-msg{display:flex;flex-direction:column;max-width:90%;animation:broMsg .24s var(--ease) both}
+@keyframes broMsg{from{opacity:0;transform:translateY(8px)}}
+.bro-msg.user{align-self:flex-end;align-items:flex-end}
+.bro-msg.bot{align-self:flex-start;align-items:flex-start}
+
+.bro-bubble{position:relative;padding:11px 14px;border-radius:18px;font-size:.87rem;line-height:1.56;word-wrap:break-word}
+.bro-msg.user .bro-bubble{background:linear-gradient(135deg,var(--acc),color-mix(in srgb,var(--acc) 78%,var(--hl2)));color:var(--acc-ink);font-weight:600;border-bottom-right-radius:5px;box-shadow:0 8px 22px var(--glow)}
+.bro-msg.bot .bro-bubble{background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-bottom-left-radius:5px}
+
+/* Formatted markdown inside bot bubbles */
+.bro-bubble p{margin:0 0 7px}.bro-bubble p:last-child{margin-bottom:0}
+.bro-bubble ul,.bro-bubble ol{margin:6px 0 8px 18px;padding:0;display:grid;gap:4px}
+.bro-bubble ul{list-style:disc}.bro-bubble ol{list-style:decimal}
+.bro-bubble strong{font-weight:700;color:var(--acc-text)}
+.bro-msg.user .bro-bubble strong{color:inherit}
+.bro-bubble code{padding:1px 6px;border-radius:6px;background:var(--card);border:1px solid var(--line2);font:600 .8em var(--mono)}
+.bro-bubble a{color:var(--mint);text-decoration:underline}
+
+/* Streaming cursor */
+.bro-cursor{display:inline-block;width:7px;height:14px;margin-left:3px;vertical-align:-2px;border-radius:2px;background:var(--acc);animation:broBlink .7s steps(2) infinite}
+@keyframes broBlink{50%{opacity:0}}
+
+/* Typing dots before first token */
+.bro-typing{display:inline-flex;align-items:center;gap:5px;padding:3px 2px}
+.bro-think-lbl{margin-left:5px;font:500 .76rem var(--mono);font-style:normal;color:var(--mut)}
+.bro-typing span{width:7px;height:7px;border-radius:50%;background:var(--acc-text);animation:broBounce 1.1s infinite ease-in-out}
+.bro-typing span:nth-child(2){animation-delay:.16s}
+.bro-typing span:nth-child(3){animation-delay:.32s}
+@keyframes broBounce{0%,80%,100%{transform:scale(.6);opacity:.4}40%{transform:scale(1);opacity:1}}
+
+/* Action buttons parsed from [[ACTION:...]] */
+.bro-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.bro-act-btn{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:var(--card);border:1px solid var(--acc-line);color:var(--acc-text);font:700 .73rem var(--mono);transition:.2s}
+.bro-act-btn:hover{background:var(--acc);color:var(--acc-ink);transform:translateY(-1px)}
+
+/* Meta row (time + copy) */
+.bro-meta{display:flex;align-items:center;gap:8px;margin-top:4px;padding:0 4px;font:500 .64rem var(--mono);color:var(--mut)}
+.bro-copy{opacity:0;transition:.18s;color:var(--mut);display:inline-flex;align-items:center;gap:3px;font:600 .64rem var(--mono)}
+.bro-msg:hover .bro-copy,.bro-copy:focus-visible{opacity:1}
+.bro-copy:hover{color:var(--acc-text)}
+
+/* Quick prompt chips */
+.bro-chips{display:flex;gap:6px;overflow-x:auto;padding:6px 14px 10px;scrollbar-width:none;flex:none}
+.bro-chips::-webkit-scrollbar{display:none}
+.bro-chip{flex:none;padding:6px 12px;border-radius:999px;border:1px solid var(--line2);background:var(--card);color:var(--ink);font-size:.75rem;font-weight:600;white-space:nowrap;transition:.2s}
+.bro-chip:hover{border-color:var(--acc);background:var(--acc-soft);color:var(--acc-text)}
+
+/* Composer */
+.bro-form{padding:10px 12px 12px;border-top:1px solid var(--line);background:var(--card2);display:flex;flex-direction:column;gap:6px}
+.bro-input-wrap{display:flex;align-items:flex-end;gap:7px;padding:6px 6px 6px 12px;border-radius:18px;background:var(--bg);border:1px solid var(--line2);transition:.22s}
+.bro-input-wrap:focus-within{border-color:var(--acc);box-shadow:0 0 0 3px var(--acc-soft)}
+.bro-input{flex:1;min-width:0;max-height:110px;resize:none;border:0;outline:0;background:none;color:var(--ink);font:500 .88rem/1.45 Manrope,system-ui,sans-serif;padding:5px 0}
+.bro-input::placeholder{color:var(--mut);opacity:.8}
+.bro-icon-btn{width:34px;height:34px;flex:none;border-radius:50%;display:grid;place-items:center;color:var(--mut);transition:.2s}
+.bro-icon-btn:hover{background:var(--acc-soft);color:var(--ink)}
+.bro-icon-btn.listening{background:#fb7185;color:#fff;animation:ping 1.2s infinite}
+.bro-send{width:36px;height:36px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--acc);color:var(--acc-ink);font-size:.86rem;transition:.2s;box-shadow:0 4px 14px var(--glow)}
+.bro-send:hover{transform:scale(1.07)}
+.bro-send:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.bro-send.stop{background:#fb7185;color:#fff}
+.bro-foot-row{display:flex;justify-content:space-between;align-items:center;padding:0 4px;font:500 .65rem var(--mono);color:var(--mut)}
+
+/* Mobile full-sheet polish */
+@media(max-width:600px){
+  .bro-fab-wrap{right:14px;bottom:14px}
+  .bro-greet{display:none!important}
+  .bro-fab{width:56px;height:56px}
+  .bro-panel,.bro-panel.wide{right:0;bottom:0;left:0;width:100vw;height:100dvh;max-height:100dvh;border-radius:0;border:0}
+  .bro-expand{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .bro-fab::before,.bro-cursor,.bro-typing span{animation:none!important}
+}

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soumyadip Samanta | Portfolio</title>
+<meta name="description" content="Portfolio of Soumyadip Samanta, B.Tech CSE student and web developer. Learn by building.">
+<meta name="theme-color" content="#03060f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="loader" id="loader" aria-hidden="true"><div class="ring"></div><span>S<b>.</b></span></div>
+
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i><i></i><canvas id="fx"></canvas></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="glow" id="glow" aria-hidden="true"></div>
+<div class="progress" id="progress"></div>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo">Soumyadip<span>.</span></a>
+  <button class="burger" id="burger" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+  <nav id="menu">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a>
+    <a href="#projects">Projects</a><a href="#location">Location</a><a href="#contact" class="btn sm mag">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-text">
+    <p class="pill"><span class="live"></span> Open to projects &amp; collaborations</p>
+    <p class="hello">Hi, I'm</p>
+    <h1 id="heroName" aria-label="Soumyadip Samanta"></h1>
+    <p class="role"><span class="prompt">&gt;</span> <span id="typed"></span><i class="caret"></i></p>
+    <p class="lead">First-year B.Tech CSE student at IEM Kolkata. I learn by building: websites, Python tools and small products that people can actually use.</p>
+    <div class="cta"><a href="#projects" class="btn mag">See my projects <i class="fa-solid fa-arrow-right"></i></a><a href="#contact" class="btn ghost mag">Contact me</a></div>
+    <div class="socials" id="heroSocials"></div>
+  </div>
+  <div class="hero-photo">
+    <div class="frame" id="tilt"><img src="Soumyadip.jpg" alt="Portrait of Soumyadip Samanta"></div>
+    <div class="float f1"><i class="fa-brands fa-python"></i> Python</div>
+    <div class="float f2"><i class="fa-solid fa-code"></i> Web Dev</div>
+    <div class="float f3"><i class="fa-solid fa-graduation-cap"></i> IEM Kolkata</div>
+  </div>
+  <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<section id="about">
+  <span class="eyebrow">01 / About</span>
+  <h2>About me</h2>
+  <p class="sub">The quick facts.</p>
+  <div class="info-grid" id="infoGrid"></div>
+</section>
+
+<section id="skills">
+  <span class="eyebrow">02 / Skills</span>
+  <h2>Expert in</h2>
+  <p class="sub">What I do best.</p>
+  <div class="skill-grid" id="skillGrid"></div>
+</section>
+
+<section id="education">
+  <span class="eyebrow">03 / Education</span>
+  <h2>Education</h2>
+  <p class="sub">My academic path so far.</p>
+  <div class="stats" id="eduStats"></div>
+  <div class="timeline" id="timeline"></div>
+</section>
+
+<section id="projects">
+  <span class="eyebrow">04 / Projects</span>
+  <h2>Projects</h2>
+  <p class="sub">Live from my <a href="#" id="ghLink" target="_blank" rel="noopener">GitHub</a>.</p>
+  <div class="chips" id="chips"></div>
+  <div class="proj-grid" id="projGrid"><p class="muted">Loading projects...</p></div>
+</section>
+
+<section id="location">
+  <span class="eyebrow">05 / Location</span>
+  <h2>Location</h2>
+  <p class="sub" id="addrLine"></p>
+  <div class="map"><iframe id="mapFrame" title="Map of my location" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  <a id="mapLink" class="btn ghost mag" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i> Open in Google Maps</a>
+</section>
+
+<section id="contact">
+  <span class="eyebrow">06 / Contact</span>
+  <h2>Contact me</h2>
+  <p class="sub">Say hello, ask a question, or start a project.</p>
+  <div class="contact-wrap">
+    <aside class="card contact-card">
+      <img src="Soumyadip1.png" alt="Soumyadip Samanta" class="avatar">
+      <h3 id="cName"></h3>
+      <a class="mail-tab" id="cMail"></a>
+      <a class="mail-tab alt" id="cPhone"></a>
+      <div class="socials" id="contactSocials"></div>
+    </aside>
+    <form class="card form" id="form" novalidate>
+      <label>Your name<input name="name" required autocomplete="name" placeholder="Your full name"></label>
+      <label>Your email<input name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label>
+      <label>Your message<textarea name="message" rows="5" required placeholder="Write your message here"></textarea></label>
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <button class="btn mag" type="submit" id="send">Send message <i class="fa-solid fa-paper-plane"></i></button>
+      <p class="status" id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><p id="foot"></p></footer>
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

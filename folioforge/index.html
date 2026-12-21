@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FolioForge | Student-built portfolio websites</title>
+<meta name="description" content="Choose a ready-made portfolio design and let a student developer build your personal website. Fast, affordable and fully responsive.">
+<meta name="theme-color" content="#0a0c10">
+<link rel="icon" type="image/png" href="assets/img/folioforge-icon.png">
+<link rel="apple-touch-icon" href="assets/img/folioforge-icon.png">
+<meta property="og:title" content="FolioForge | Student-built portfolio websites">
+<meta property="og:description" content="Choose a ready-made portfolio design and let a student developer build your personal website. Fast, affordable and fully responsive.">
+<meta property="og:image" content="assets/img/folioforge-logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="assets/img/folioforge-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/bro-ai.css">
+<script>try{var t=localStorage.getItem("ff-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo" aria-label="FolioForge Home"><img class="site-logo" src="assets/img/folioforge-logo.png" alt="FolioForge"></a>
+  <nav id="menu" aria-label="Main">
+    <a href="#services">Services</a>
+    <a href="#designs">Designs</a>
+    <a href="#process">How it works</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#team">Developers</a>
+    <a href="#faq">FAQ</a>
+    <a href="#order" class="btn sm menu-cta">Order now</a>
+  </nav>
+  <div class="nav-tools">
+    <button class="cmd-trigger" id="cmdBtn" aria-label="Open quick search (Ctrl+K)" title="Quick jump (Ctrl+K)">
+      <i class="fa-solid fa-magnifying-glass"></i><span>Search</span><kbd>Ctrl K</kbd>
+    </button>
+    <button class="bro-nav-btn" id="broNavBtn" aria-label="Ask Bro AI">
+      <img class="bro-nav-avatar" src="assets/img/bro-ai-logo.jpg" alt="" aria-hidden="true"><span>Bro AI</span>
+    </button>
+    <button class="icon" id="themeBtn" aria-label="Switch colour theme"><i class="fa-solid fa-sun"></i></button>
+    <a href="#order" class="btn sm nav-cta">Order now</a>
+    <button class="icon burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="pill"><span class="live"></span><span id="heroBadge">Now taking student orders</span></p>
+      <h1 id="heroTitle">Get a portfolio that gets you noticed.</h1>
+      <p class="lead" id="heroText"></p>
+      <div class="cta">
+        <a href="#designs" class="btn">Browse designs <i class="fa-solid fa-arrow-right"></i></a>
+        <button class="btn ghost" type="button" id="heroAskBro"><i class="fa-solid fa-wand-magic-sparkles"></i> Ask Bro AI</button>
+      </div>
+      <div class="hero-stats" id="heroStats"></div>
+    </div>
+
+    <div class="hero-visual" id="heroVisual">
+      <div class="float f1"><i class="fa-solid fa-mobile-screen"></i> Mobile friendly</div>
+      <div class="float f2"><i class="fa-solid fa-bolt"></i> Fast delivery</div>
+      <div class="browser">
+        <div class="b-bar"><i></i><i></i><i></i><span class="b-url"><i class="fa-solid fa-lock"></i> yourname.dev</span></div>
+        <div class="screen swap" id="heroScreen"><iframe title="Live design preview" tabindex="-1" aria-hidden="true" width="1280" height="800"></iframe></div>
+      </div>
+      <div class="hero-cap">
+        <div><small>Live demo</small><strong id="heroCap"></strong></div>
+        <div class="dots" id="heroDots"></div>
+        <button class="btn ghost sm" id="heroOpen"><i class="fa-regular fa-eye"></i> Preview</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST / QUALITY HIGHLIGHTS -->
+<section class="trust-sec" aria-label="Why FolioForge">
+  <div class="wrap">
+    <div class="trust-grid rv" id="trustGrid"></div>
+    <div class="tech-marquee rv" aria-label="Technologies we use">
+      <span class="tech-label">Built with</span>
+      <div class="tech-track" id="techTrack"></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">01 / Services</span>
+      <h2>Which type of portfolio do you need?</h2>
+      <p>Choose the kind of site that fits your goal. You can change your mind any time before we start.</p>
+    </div>
+    <div class="type-grid" id="typeGrid"></div>
+  </div>
+</section>
+
+<!-- DESIGNS -->
+<section id="designs">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">02 / Designs</span>
+      <h2>Pick a design you love</h2>
+      <p>Every card is a real, working portfolio. Open the preview and test it on desktop, tablet and phone.</p>
+    </div>
+    <div class="tools rv">
+      <label class="search"><i class="fa-solid fa-magnifying-glass"></i><input id="search" type="search" placeholder="Search designs, e.g. dark, minimal" aria-label="Search designs"></label>
+      <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+    </div>
+    <p class="count" id="demoCount" aria-live="polite"></p>
+    <div class="demo-grid" id="demoGrid"></div>
+    <div class="more"><button class="btn ghost" id="moreBtn" hidden>Show more designs <i class="fa-solid fa-chevron-down"></i></button></div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">03 / How it works</span>
+      <h2>From idea to live site in four steps</h2>
+    </div>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">04 / Pricing</span>
+      <h2>Simple, student-friendly pricing</h2>
+      <p>Pick the package that matches how much you want built. Add extras in the order form.</p>
+    </div>
+    <div class="plan-grid" id="planGrid"></div>
+    <!-- Interactive Price & Timeline Estimator -->
+    <div class="card est rv" id="estimator">
+      <div class="est-head">
+        <div>
+          <span class="eyebrow">Instant quote</span>
+          <h3>Estimate your portfolio cost & delivery</h3>
+          <p class="muted">Mix a package, optional add-ons, and express delivery to calculate your exact price before ordering.</p>
+        </div>
+        <button class="btn ghost sm" type="button" id="estReset"><i class="fa-solid fa-rotate-left"></i> Reset</button>
+      </div>
+      <div class="est-grid">
+        <div class="est-controls">
+          <div class="est-group">
+            <span class="est-label">1. Base package</span>
+            <div class="est-plans" id="estPlans" role="radiogroup" aria-label="Choose package for estimate"></div>
+          </div>
+          <div class="est-group">
+            <span class="est-label">2. Add-ons (optional)</span>
+            <div class="est-addons" id="estAddons"></div>
+          </div>
+          <label class="est-express" id="estExpressWrap">
+            <input type="checkbox" id="estExpress">
+            <div>
+              <strong><i class="fa-solid fa-bolt"></i> Express Delivery</strong>
+              <small id="estExpressNote"></small>
+            </div>
+            <span class="est-fee" id="estExpressFee"></span>
+          </label>
+        </div>
+        <div class="est-summary">
+          <small class="est-tag">Estimated Total</small>
+          <div class="est-total" id="estTotal">₹2,999</div>
+          <div class="est-meta">
+            <span><i class="fa-regular fa-clock"></i> Delivery: <strong id="estDays">4–5 days</strong></span>
+            <span><i class="fa-solid fa-shield-halved"></i> One-time payment</span>
+          </div>
+          <ul class="est-breakdown" id="estBreakdown"></ul>
+          <div class="est-actions">
+            <button class="btn" type="button" id="estApply"><i class="fa-solid fa-check"></i> Apply to order form</button>
+            <button class="btn ghost sm" type="button" id="estAskBro"><i class="fa-solid fa-wand-magic-sparkles"></i> Ask Bro AI to optimize</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">05 / Developers</span>
+      <h2>Meet the developers</h2>
+      <p>Real students who build real projects. Choose who you would like to work with, or let us assign someone.</p>
+    </div>
+    <div class="dev-grid" id="devGrid"></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap narrow">
+    <div class="head rv">
+      <span class="eyebrow">06 / FAQ</span>
+      <h2>Questions, answered</h2>
+    </div>
+    <div class="faq" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ORDER -->
+<section id="order">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">07 / Order</span>
+      <h2>Tell us what you want</h2>
+      <p>Fill this in and we will get back to you with the next steps. It takes about two minutes.</p>
+    </div>
+    <div class="order-grid">
+      <aside class="card side rv">
+        <h3>Your selection</h3>
+        <ul class="picked" id="picked"></ul>
+        <hr>
+        <h3>Talk to us directly</h3>
+        <ul class="reach" id="reach"></ul>
+        <div class="socials" id="orderSocials"></div>
+      </aside>
+
+      <form class="card form rv" id="form" novalidate>
+        <div class="two">
+          <label>Your name *<input name="name" id="f_name" required autocomplete="name" placeholder="Your full name"></label>
+          <label>Email *<input name="email" id="f_email" type="email" required autocomplete="email" placeholder="you@example.com"></label>
+        </div>
+        <div class="two">
+          <label>Phone / WhatsApp<input name="phone" id="f_phone" type="tel" autocomplete="tel" placeholder="+91 98765 43210"></label>
+          <label>College / course<input name="college" id="f_college" placeholder="e.g. B.Tech CSE, IEM Kolkata"></label>
+        </div>
+        <div class="two">
+          <label>Portfolio type<select name="type" id="f_type"></select></label>
+          <label>Package *<select name="plan" id="f_plan" required></select></label>
+        </div>
+        <div class="two">
+          <label>Design<select name="design" id="f_design"></select></label>
+          <label>Preferred developer<select name="developer" id="f_dev"></select></label>
+        </div>
+        <fieldset>
+          <legend>Extras (optional)</legend>
+          <div class="checks" id="addons"></div>
+        </fieldset>
+        <label>Deadline (optional)<input name="deadline" id="f_deadline" type="date"></label>
+        <label>Tell us about yourself *<textarea name="message" id="f_message" rows="5" required placeholder="Your skills, projects, links, colours you like, anything we should know"></textarea></label>
+        <input type="text" name="_honey" id="f_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <div class="actions">
+          <button class="btn" type="submit" id="send">Proceed to Payment <i class="fa-solid fa-lock"></i></button>
+          <a class="btn ghost" id="waBtn" target="_blank" rel="noopener" hidden><i class="fa-brands fa-whatsapp"></i> Inquire on WhatsApp</a>
+          <button class="btn ghost sm" type="button" id="copyOrder"><i class="fa-regular fa-copy"></i> Copy summary</button>
+        </div>
+        <p class="pay-reassure"><i class="fa-solid fa-shield-halved"></i> Select your requirements above to pay via UPI QR. Your order is confirmed once you send your UTR number on WhatsApp.</p>
+        <p class="draft-note" id="draftNote" hidden><i class="fa-regular fa-floppy-disk"></i> Draft auto-saved locally. <button type="button" id="clearDraft">Clear draft</button></p>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <a href="#home" class="logo" aria-label="FolioForge Home"><img class="site-logo foot-logo" src="assets/img/folioforge-logo.png" alt="FolioForge"></a>
+      <p class="muted" id="footTag"></p>
+    </div>
+    <div class="socials" id="footSocials"></div>
+    <a href="#home" class="top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+  </div>
+  <p class="copy" id="copy"></p>
+</footer>
+
+<!-- Live preview modal -->
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="m-back" data-close></div>
+  <div class="m-box">
+    <header class="m-bar">
+      <div class="m-title"><strong id="mTitle"></strong><small id="mCat"></small></div>
+      <div class="m-devices" role="group" aria-label="Preview size">
+        <button data-dev="desktop" class="on" aria-label="Desktop size"><i class="fa-solid fa-desktop"></i></button>
+        <button data-dev="tablet" aria-label="Tablet size"><i class="fa-solid fa-tablet-screen-button"></i></button>
+        <button data-dev="mobile" aria-label="Phone size"><i class="fa-solid fa-mobile-screen"></i></button>
+      </div>
+      <div class="m-actions">
+        <button class="icon" id="mPrev" aria-label="Previous design"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="icon" id="mNext" aria-label="Next design"><i class="fa-solid fa-chevron-right"></i></button>
+        <a class="btn ghost sm" id="mOpen" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i><span>New tab</span></a>
+        <button class="btn sm" id="mChoose"><i class="fa-solid fa-check"></i><span>Choose this</span></button>
+        <button class="icon" id="mClose" aria-label="Close preview"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+    </header>
+    <div class="m-stage" id="mStage" data-dev="desktop">
+      <div class="m-device"><iframe id="mFrame" title="Design preview"></iframe></div>
+      <div class="m-loading" id="mLoad"><span class="spin"></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- Floating compare dock -->
+<div class="cmp-dock" id="cmpDock" hidden aria-live="polite">
+  <div class="cmp-dock-items" id="cmpDockItems"></div>
+  <div class="cmp-dock-actions">
+    <button class="btn ghost sm" type="button" id="cmpClear">Clear</button>
+    <button class="btn sm" type="button" id="cmpOpen"><i class="fa-solid fa-code-compare"></i> Compare (<span id="cmpCount">0</span>)</button>
+  </div>
+</div>
+
+<!-- Side-by-side design comparator modal -->
+<div class="modal cmp-modal" id="cmpModal" hidden role="dialog" aria-modal="true" aria-labelledby="cmpTitle">
+  <div class="m-back" data-cmp-close></div>
+  <div class="cmp-box">
+    <header class="m-bar">
+      <div class="m-title"><strong id="cmpTitle">Compare Designs</strong><small>Side-by-side breakdown</small></div>
+      <div class="m-actions">
+        <button class="btn ghost sm" type="button" id="cmpAskBro"><i class="fa-solid fa-wand-magic-sparkles"></i><span>Ask Bro AI</span></button>
+        <button class="icon" type="button" id="cmpClose" aria-label="Close comparator"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+    </header>
+    <div class="cmp-body" id="cmpBody"></div>
+  </div>
+</div>
+
+<!-- Command palette (Ctrl+K) -->
+<div class="cmd-modal" id="cmdModal" hidden role="dialog" aria-modal="true" aria-label="Quick command palette">
+  <div class="cmd-back" data-cmd-close></div>
+  <div class="cmd-box">
+    <div class="cmd-input-row">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input id="cmdInput" type="text" placeholder="Search designs, packages, developers, actions or ask Bro AI..." autocomplete="off">
+      <kbd>ESC</kbd>
+    </div>
+    <ul class="cmd-list" id="cmdList" role="listbox"></ul>
+    <div class="cmd-foot">
+      <span><kbd>↑↓</kbd> Navigate</span>
+      <span><kbd>↵</kbd> Select</span>
+      <span><kbd>ESC</kbd> Close</span>
+    </div>
+  </div>
+</div>
+
+<!-- Payment / UPI QR Checkout Modal -->
+<div class="modal pay-modal" id="payModal" hidden role="dialog" aria-modal="true" aria-labelledby="payTitle">
+  <div class="m-back" data-pay-close></div>
+  <div class="pay-box">
+    <header class="m-bar pay-bar">
+      <div class="m-title">
+        <strong id="payTitle">Complete Your Payment</strong>
+        <small id="payRefLabel">Order Ref: FF-000000</small>
+      </div>
+      <div class="pay-steps" aria-label="Checkout progress">
+        <span class="done"><i class="fa-solid fa-check"></i> Details</span>
+        <span class="on" id="payStepPay">2. Pay &amp; UTR</span>
+        <span id="payStepDone">3. WhatsApp</span>
+      </div>
+      <button class="icon" type="button" id="payClose" aria-label="Close payment window"><i class="fa-solid fa-xmark"></i></button>
+    </header>
+
+    <div class="pay-body" id="payCheckoutView">
+      <div class="pay-grid">
+        <!-- Left: Summary & UPI QR -->
+        <section class="pay-left" aria-label="Payment QR and summary">
+          <div class="pay-amount-card">
+            <span class="pay-lbl">Total Amount Payable</span>
+            <div class="pay-amount" id="payAmount">₹0</div>
+            <div class="pay-meta-row">
+              <span><i class="fa-solid fa-shield-halved"></i> One-time payment</span>
+              <span id="payDelivery" hidden><i class="fa-regular fa-clock"></i> <strong id="payDeliveryVal"></strong></span>
+            </div>
+            <ul class="pay-breakdown" id="payBreakdown"></ul>
+          </div>
+
+          <div class="pay-qr-card">
+            <div class="pay-qr-head">
+              <strong id="payPayee">SOUMYADIP SAMANTA</strong>
+              <span class="pay-badge" id="payQrLock"><i class="fa-solid fa-lock"></i> Auto-set: ₹0</span>
+            </div>
+            <div class="pay-qr-frame" id="payQrFrame">
+              <img id="payQrImg" src="assets/img/payment-qr.png" alt="FolioForge dynamic UPI payment QR code">
+            </div>
+            <div class="pay-qr-actions">
+              <a class="btn sm pay-upi-btn" id="payUpiDeepLink" href="#" hidden><i class="fa-solid fa-mobile-screen-button"></i> Pay via UPI App</a>
+              <a class="btn ghost sm" id="payQrDownload" href="assets/img/payment-qr.png" download="FolioForge-Payment-QR.png"><i class="fa-solid fa-download"></i> Save QR</a>
+              <button class="btn ghost sm" type="button" id="payQrInvert" aria-pressed="false"><i class="fa-solid fa-circle-half-stroke"></i> Dark QR</button>
+            </div>
+            <div class="pay-upi-row" id="payUpiRow" hidden>
+              <div>
+                <small>UPI ID</small>
+                <strong id="payUpiId"></strong>
+              </div>
+              <button class="btn ghost sm" type="button" id="payUpiCopy"><i class="fa-regular fa-copy"></i> Copy</button>
+            </div>
+            <p class="pay-apps">Works with <strong>GPay</strong> · <strong>PhonePe</strong> · <strong>Paytm</strong> · <strong>BHIM</strong> · Any UPI App</p>
+            <p class="pay-note" id="payNote"></p>
+            <p class="pay-gallery-tip" id="payGalleryTip" hidden><i class="fa-solid fa-circle-info"></i> On mobile for amounts over ₹2,000, some UPI apps limit gallery QR uploads — tap <strong>Pay via UPI App</strong>, scan from another screen, or copy the UPI ID.</p>
+          </div>
+        </section>
+
+        <!-- Right: UTR Verification Form -->
+        <form class="pay-right" id="payForm" novalidate>
+          <div class="pay-right-head">
+            <h3>Submit Payment Details</h3>
+            <p class="muted">After paying via QR, enter your transaction reference (UTR) below to send your order and payment proof on WhatsApp.</p>
+          </div>
+
+          <label class="pay-field">
+            <span class="pf-top">UTR / UPI Reference Number * <small class="pf-count" id="utrStatus"></small></span>
+            <input name="utr" id="p_utr" type="text" inputmode="text" maxlength="22" autocomplete="off" spellcheck="false" placeholder="e.g. 412345678901 (12 digits)">
+            <small class="pf-help">Find the 12-digit UTR / Ref ID in your UPI app's payment receipt.</small>
+          </label>
+
+          <div class="two">
+            <label class="pay-field">
+              <span>Amount Paid (₹) *</span>
+              <input name="paidAmount" id="p_amount" type="number" min="1" step="1" inputmode="numeric" placeholder="0">
+            </label>
+            <label class="pay-field">
+              <span>UPI App Used *</span>
+              <select name="upiApp" id="p_app">
+                <option value="">Select app</option>
+                <option value="Google Pay">Google Pay</option>
+                <option value="PhonePe">PhonePe</option>
+                <option value="Paytm">Paytm</option>
+                <option value="BHIM UPI">BHIM UPI</option>
+                <option value="Amazon Pay">Amazon Pay</option>
+                <option value="CRED">CRED</option>
+                <option value="Other UPI / Bank App">Other UPI / Bank App</option>
+              </select>
+            </label>
+          </div>
+          <p class="pay-warn" id="payAmtWarn" hidden><i class="fa-solid fa-triangle-exclamation"></i> <span>Entered amount differs from your estimated total. Please mention the reason in the note or double-check before sending.</span></p>
+
+          <div class="two">
+            <label class="pay-field">
+              <span>Payer Name / Sender UPI <small class="pf-opt">(optional)</small></span>
+              <input name="payer" id="p_payer" type="text" autocomplete="off" placeholder="If paid from another account">
+            </label>
+            <label class="pay-field">
+              <span>Payment Date</span>
+              <input name="payDate" id="p_date" type="date">
+            </label>
+          </div>
+
+          <label class="pay-check">
+            <input type="checkbox" id="p_confirm">
+            <span>I have completed the payment of <strong id="payConfirmAmt">₹0</strong> and verified my UTR number. I will attach my payment screenshot in WhatsApp for faster confirmation.</span>
+          </label>
+
+          <p class="status pay-status" id="payStatus" role="status" aria-live="polite"></p>
+
+          <div class="pay-actions">
+            <button class="btn pay-wa-btn" type="submit" id="paySubmit"><i class="fa-brands fa-whatsapp"></i> Send Payment &amp; Order on WhatsApp</button>
+            <button class="btn ghost sm" type="button" id="payBack"><i class="fa-solid fa-arrow-left"></i> Edit Order Details</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Confirmation Screen after launching WhatsApp -->
+    <div class="pay-body pay-done" id="payDoneView" hidden>
+      <div class="pay-done-card">
+        <span class="pay-done-ico"><i class="fa-brands fa-whatsapp"></i></span>
+        <h3>Almost done! Press Send in WhatsApp</h3>
+        <p class="muted">Your order summary and payment details are ready in WhatsApp. Your order will be confirmed after manual verification of your UTR number.</p>
+
+        <div class="pay-receipt" id="payReceipt">
+          <div><small>Order Reference</small><strong id="rcRef">FF-000000</strong></div>
+          <div><small>Amount Reported</small><strong id="rcAmt">₹0</strong></div>
+          <div class="rc-utr">
+            <div><small>UTR / Reference No.</small><strong id="rcUtr">—</strong></div>
+            <button class="btn ghost sm" type="button" id="rcCopyUtr"><i class="fa-regular fa-copy"></i> Copy</button>
+          </div>
+        </div>
+
+        <ol class="pay-next-steps">
+          <li><strong>Tap Send</strong> in the WhatsApp chat that just opened.</li>
+          <li><strong>Attach your payment screenshot</strong> in the same chat for faster verification.</li>
+          <li>We will verify your UTR and confirm your project start within <strong>24 hours</strong>.</li>
+        </ol>
+
+        <p class="pay-backup-note" id="payBackupNote"></p>
+
+        <div class="pay-done-actions">
+          <a class="btn pay-wa-btn" id="rcOpenWa" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Open WhatsApp Again</a>
+          <button class="btn ghost" type="button" id="rcCopyMsg"><i class="fa-regular fa-copy"></i> Copy Full Message</button>
+          <button class="btn ghost sm" type="button" id="rcFinish">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/data.js"></script>
+<script src="js/qr.js"></script>
+<script src="js/main.js"></script>
+<script src="js/bro-ai.js"></script>
+</body>
+</html>
+

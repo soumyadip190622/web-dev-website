@@ -1,0 +1,14 @@
+{
+  "name": "folioforge",
+  "version": "2.0.0",
+  "description": "FolioForge student-built portfolio service website with Bro AI real-time Gemini assistant",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node scripts/dev-server.js",
+    "dev": "node --watch scripts/dev-server.js"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}
